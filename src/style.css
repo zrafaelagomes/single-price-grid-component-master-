@@ -1,0 +1,159 @@
+@import url('https://fonts.googleapis.com/css2?family=Karla:wght@400;700&display=swap');
+
+body {
+    font-family: 'Karla', sans-serif;
+    background-color: hsl(204, 43%, 93%); /* Cor de fundo cinza-azulada clara */
+    color: hsl(218, 22%, 67%); /* Cor padrão do texto */
+    display: flex; /* Usa flexbox para centralizar o conteúdo */
+    justify-content: center; /* Centraliza horizontalmente */
+    align-items: center; /* Centraliza verticalmente */
+    min-height: 100vh; /* Faz o body ocupar toda a altura da janela */
+    padding: 1.5rem; /* Espaçamento interno das bordas */
+}
+
+.container {
+    background-color: white; /* Fundo branco do card principal */
+    border-radius: 10px; /* Cantos arredondados */
+    overflow: hidden; /* Impede que conteúdo transborde as bordas */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1); /* Sombra leve ao redor */
+    max-width: 700px; /* Largura máxima do componente */
+}
+
+.community {
+    padding: 2.5rem; /* espaçamento correto do layout desktop */
+}
+
+/* Título principal */
+.community h1 {
+    color: hsl(179, 62%, 43%);    /* cor teal forte */
+    font-size: 1.75rem;           /* tamanho maior, igual ao design */
+    font-weight: 700;             /* peso negrito */
+    margin-bottom: 1.2rem;        /* mais espaço abaixo do título */
+}
+
+/* Subtítulo (linha verde) */
+.community .highlight {
+    color: hsl(71, 73%, 54%);     /* verde vibrante */
+    font-weight: 700;             /* negrito */
+    font-size: 1.05rem;           /* tamanho equilibrado */
+    margin-bottom: 1rem;          /* espaço entre subtítulo e descrição */
+}
+
+/* Descrição (parágrafos cinza) */
+.community .description {
+    color: hsl(218, 22%, 67%);    /* cinza médio */
+    line-height: 1.7;             /* espaçamento confortável */
+    font-size: 1rem;              /* texto levemente maior */
+    font-weight: 400;             /* peso normal */
+}
+
+.bottom {
+    display: grid; /* Usa grid layout */
+    grid-template-columns: 1fr 1fr; /* Divide em duas colunas iguais */
+    color: white; /* Define o texto em branco para as seções de baixo */
+}
+
+.subscription {
+    background-color: hsl(179, 62%, 43%); /* Fundo azul-esverdeado */
+    padding: 2rem; /* Espaçamento interno */
+    display: flex; /* Usa flexbox para organizar o conteúdo */
+    flex-direction: column; /* Coloca os elementos em coluna */
+    justify-content: center; /* Centraliza verticalmente dentro da seção */
+}
+
+.subscription h2 {
+    font-size: 1.2rem; /* Tamanho do subtítulo */
+    margin-bottom: 1rem; /* Espaço abaixo do título */
+}
+
+.subscription .price {
+    display: flex;               /* Coloca $29 e “per month” na mesma linha */
+    align-items: center;         /* Centraliza verticalmente o texto */
+    justify-content: flex-start; /* Alinha tudo à esquerda */
+    gap: 0.5rem;                 /* Espaço entre número e texto */
+    font-size: 1rem;             /* Tamanho base do texto */
+    margin-bottom: 0.5rem;       /* Espaçamento inferior */
+    color: hsl(204, 43%, 93%);   /* Cor cinza-clara */
+}
+
+.subscription .amount {
+    font-size: 2.2rem;           /* Tamanho grande do valor ($29) */
+    font-weight: 700;            /* Negrito */
+    color: white;                /* Cor branca */
+    line-height: 1;              /* Remove espaçamento vertical extra */
+    margin-right: 0.25rem;       /* Pequeno espaço à direita */
+}
+
+.subscription .note {
+  color: hsl(204, 43%, 93%); /* Cinza-claro do texto secundário */
+  font-size: 0.9rem; /* Texto um pouco menor */
+  margin-bottom: 1.5rem; /* Espaço antes do botão */
+}
+
+/* ----------------------------------------------------
+   BOTÃO SIGN UP — versão final, idêntica ao design original
+---------------------------------------------------- */
+/* ----------------------------------------------------
+   BOTÃO SIGN UP — mais alto e menos largo (versão final)
+---------------------------------------------------- */
+.btn-signup {
+  display: block;                     /* Permite centralizar facilmente */
+  width: 85%;                         /* Reduz a largura (de 100% para 85%) */
+  margin: 0 auto;                     /* Centraliza horizontalmente */
+  background-color: hsl(71, 73%, 54%); /* Verde principal */
+  border: none;                        /* Remove borda padrão */
+  color: white;                        /* Texto branco */
+  font-weight: 700;                    /* Negrito */
+  font-size: 1.1rem;                   /* Texto um pouco maior */
+  padding: 1.2rem 0;                   /* Altura mais “gorda” (~3.5rem total) */
+  border-radius: 10px;                 /* Bordas bem arredondadas */
+  cursor: pointer;                     /* Muda o cursor ao passar o mouse */
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15); /* Sombra leve */
+  transition: all 0.25s ease;          /* Transição suave */
+  letter-spacing: 0.3px;               /* Espaçamento sutil entre letras */
+  text-align: center;                  /* Garante centralização do texto */
+}
+
+/* Hover: muda o tom e cria leve movimento */
+.btn-signup:hover {
+  background-color: hsl(71, 73%, 60%); /* Verde mais claro */
+  transform: translateY(-2px);         /* Move o botão levemente para cima */
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12); /* Ajusta sombra */
+}
+
+/* Efeito ao clicar */
+.btn-signup:active {
+  transform: translateY(0);            /* Retorna à posição original */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Reduz sombra */
+}
+
+/* Foco (acessibilidade) */
+.btn-signup:focus {
+  outline: 3px solid hsl(179, 62%, 47%);
+  outline-offset: 3px;   /* Espaçamento da borda de foco */
+}
+
+
+/* ----------------------------------------------------
+   BLOCO WHY US
+   Lista com motivos para escolher a plataforma
+---------------------------------------------------- */
+.why-us {
+  background-color: hsl(179, 62%, 47%); /* Azul-esverdeado mais claro */
+  padding: 2rem; /* Espaçamento interno */
+}
+
+/* Título "Why Us" */
+.why-us h3 {
+  font-size: 1.2rem; /* Tamanho médio */
+  margin-bottom: 1rem; /* Espaço abaixo */
+  color: white; /* Branco */
+}
+
+/* Lista sem marcadores */
+.why-us ul {
+  list-style: none; /* Remove os bullets da lista */
+  line-height: 1.6; /* Espaçamento entre os itens */
+  font-size: 0.9rem; /* Tamanho levemente menor */
+  color: hsl(204, 43%, 93%); /* Cinza-claro */
+}

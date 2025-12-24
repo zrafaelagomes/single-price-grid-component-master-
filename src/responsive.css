@@ -1,0 +1,109 @@
+@media (max-width: 768px) {
+
+  /* Ajusta o espaçamento geral da página */
+  body {
+    padding: 1rem;
+    display: block; /* remove o flex do body para evitar distorções */
+  }
+
+  /* Container principal — menor largura e bordas mantidas */
+  .container {
+    max-width: 330px;
+    margin: 0 auto;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  }
+
+  .highlight  {
+    color: hsl(71, 73%, 54%);
+    font-weight: 700;
+    padding-top: 0.8rem;
+  }
+
+  /* SEÇÃO SUPERIOR */
+  .community {
+    padding: 2rem 1.5rem;
+  }
+
+  .community h1 {
+    font-size: 1.4rem;
+    margin-bottom: 1rem;
+  }
+
+  .community .highlight {
+    font-size: 1rem;
+    margin-bottom: 1rem;
+  }
+
+  .community .description {
+    font-size: 0.9rem;
+    line-height: 1.6;
+  }
+
+  /* PARTE INFERIOR */
+  .bottom {
+    display: flex;
+    flex-direction: column; /* Empilha Subscription e Why Us */
+    width: 100%;
+  }
+
+  /* SUBSCRIPTION */
+  .subscription {
+    padding: 2rem 1.5rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+  }
+
+  .subscription h2 {
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+  }
+
+  .subscription .price {
+  display: flex;              /* Mantém o número e o texto lado a lado */
+  align-items: center;        /* Alinha "per month" ao meio do $29 */
+  justify-content: flex-start;/* Mantém alinhado à esquerda */
+  gap: 0.5rem;                /* Espaço entre o número e o texto */
+  font-size: 1rem;
+  margin-bottom: 0.6rem;
+}
+
+/* Valor principal ($29) */
+.subscription .amount {
+  font-size: 2.4rem;          /* Mantém proporção visual */
+  font-weight: 700;
+  line-height: 1;             /* Impede deslocamento vertical */
+  color: white;
+}
+
+  .subscription .note {
+    margin-bottom: 1.6rem;
+  }
+
+  /* BOTÃO */
+  .btn-signup {
+    width: 100%;
+    padding: 1.2rem 0;
+    border-radius: 8px;
+    margin: 0;
+  }
+
+  /* WHY-US */
+  .why-us {
+    padding: 2rem 1.5rem;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+  }
+
+  .why-us h3 {
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+  }
+
+  .why-us ul {
+    font-size: 0.9rem;
+    line-height: 1.6;
+  }
+}
